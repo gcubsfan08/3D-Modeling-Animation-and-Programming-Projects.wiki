@@ -1,6 +1,6 @@
 # 3D Models
 
-## 3D Nature Design Models
+## Nature Design Models
 
 ### Grass
 
