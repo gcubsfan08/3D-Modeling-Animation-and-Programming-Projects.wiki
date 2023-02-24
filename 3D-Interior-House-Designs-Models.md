@@ -1,6 +1,6 @@
 # 3D Models
 
-## Interior House Designs
+## Interior House Designs Models
 
 ### House 1
 
